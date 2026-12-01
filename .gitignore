@@ -1,0 +1,28 @@
+# --- NUNCA publicar chaves privadas ou senhas ---
+*.p12
+*.pfx
+*.key
+*.jks
+*.pem
+!exemplos/certificado_exemplo.pem
+.env
+certificados/
+certs/
+chaves-cifra/
+*.n3
+
+# repositório local de confiança (cada pessoa define o seu)
+confiaveis/
+
+# saídas geradas ao testar
+*_assinado.pdf
+*_adulterado.pdf
+!exemplos/*_assinado.pdf
+!exemplos/*_adulterado*.pdf
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
